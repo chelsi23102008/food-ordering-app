@@ -1,0 +1,5 @@
+lunch_deal:
+  name: Lunch deal
+  discount_percent: 20
+  minimum_checkout_minor: 29900
+  max_discount_minor: 10000

@@ -1,0 +1,13 @@
+paneer_bowl:
+  restaurant: green_bowl
+  category: one
+  name: Paneer Bowl
+  dietary_type: veg
+  regular_price_minor: 25000
+
+chicken_mandi:
+  restaurant: spice_kitchen
+  category: two
+  name: Chicken Mandi
+  dietary_type: non_veg
+  regular_price_minor: 35000

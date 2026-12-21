@@ -1,0 +1,8 @@
+pending_upi:
+  restaurant: green_bowl
+  user: one
+  order_number: TEST-0001
+  delivery_address_snapshot: 12 Lake Road
+  subtotal_minor: 50000
+  total_minor: 50000
+  payment_method: upi

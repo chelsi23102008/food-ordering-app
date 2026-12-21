@@ -1,0 +1,13 @@
+green_bowl:
+  owner: fixture_restaurant_owner
+  name: Green Bowl
+  location: Panaji
+  latitude: 15.4909
+  longitude: 73.8278
+
+spice_kitchen:
+  owner: fixture_restaurant_owner
+  name: Spice Kitchen
+  location: Panaji
+  latitude: 15.4950
+  longitude: 73.8290

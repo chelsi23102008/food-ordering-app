@@ -1,0 +1,12 @@
+one:
+  email: fixture-one@example.test
+  auth_subject: "auth0|fixture-one"
+
+two:
+  email: fixture-two@example.test
+  auth_subject: "auth0|fixture-two"
+
+fixture_restaurant_owner:
+  email: fixture-restaurant-owner@example.test
+  auth_subject: "auth0|fixture-restaurant-owner"
+  role: restaurant_owner
